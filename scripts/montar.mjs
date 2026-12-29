@@ -38,7 +38,7 @@ ${rodape}
 `;
 const grava = (p, t) => { const f = join(SAIDA, p); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, t); };
 const PRECO = (id) => `<span class="preco" data-preco="${id}">R$&nbsp;00,00</span>`;
-const LARG = ['l7', 'l5', 'l5', 'l7', 'l4', 'l4', 'l4', 'l7', 'l5'];
+const LARG = ['l7', 'l5', 'l4', 'l4', 'l4', 'l5', 'l7', 'l4', 'l4', 'l4'];
 const cartao = (s, c = '') => `<article class="site ${c}" data-site="${s.id}" data-busca="${h((s.ramo + ' ' + s.busca).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase())}"${s.tres ? ' data-tres' : ''}><a href="/sites/${s.id}/"><span class="moldura"><span class="janela s-${s.id}"><img src="/img/sites/${s.id}-longa.webp" alt="" width="900" height="3300" loading="lazy" decoding="async"></span><span class="encaixe">${ico('seta')}</span></span><span class="ficha"><h3>${s.nome}</h3><span class="resumo">${s.resumo}</span>${PRECO(s.id)}</span></a></article>`;
 
 /* ---------- início ---------- */

@@ -1,6 +1,6 @@
 # Template de loja virtual da Nuvrix
 
-<a href="https://nuvrix-group.github.io/Nuvrix-template-loja-virtual/"><img src="docs/capa.svg" width="100%" alt="Capa animada: os nove sites à venda passam um por um na tela do computador e do celular"></a>
+<a href="https://nuvrix-group.github.io/Nuvrix-template-loja-virtual/"><img src="docs/capa.svg" width="100%" alt="Capa animada: os dez sites à venda passam um por um na tela do computador e do celular"></a>
 
 Uma loja que vende arquivo. A pessoa vê o produto funcionando, entra na conta, paga na página da Stripe e o download abre sozinho na conta dela. Aqui ela vende os sites prontos da Nuvrix, e quem é do grupo pode trocar os produtos, as cores e os textos para montar outra.
 

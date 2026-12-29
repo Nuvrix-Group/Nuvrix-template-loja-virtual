@@ -3,7 +3,7 @@
   "arquivo": "lp-calcados.zip",
   "arquivos": 39,
   "zip": 2479592,
-  "sha256": "b553c5c96552b2571eb5bfd2bfbcb8950c73c42e2b3f3241f9a25f4ec19678b6",
+  "sha256": "1264f2759ec4e67148f6c6b5b5406f1fa94ecc7228c9358b32dd3fa9f759f6d4",
   "topo": [
    "README.md",
    "css/",
@@ -21,7 +21,7 @@
   "arquivo": "lp-salao-de-beleza.zip",
   "arquivos": 35,
   "zip": 1366761,
-  "sha256": "617303e08d9b4ef7f2536a0608f3eb3ecf19529548c8581574faf350f2f7ca3e",
+  "sha256": "87fd1962ae539253dfbdd216f4238da79694d0ce07d90073496191e7e85df799",
   "topo": [
    "README.md",
    "css/",
@@ -39,7 +39,25 @@
   "arquivo": "lp-celulares.zip",
   "arquivos": 43,
   "zip": 969249,
-  "sha256": "1b91d4bf866ea2052ae9acdd735315864b20e7c02b5d7b5e23860daac5646b98",
+  "sha256": "f500aaf5415d93a67aba3c7d2506b414791d3ef8fd723fa08d1d39bc82ce16a5",
+  "topo": [
+   "README.md",
+   "css/",
+   "favicon.svg",
+   "gerencia.html",
+   "img/",
+   "index.html",
+   "js/",
+   "modelo/",
+   "LICENSE",
+   "COMO-COLOCAR-NO-AR.txt"
+  ]
+ },
+ "materiais-de-construcao": {
+  "arquivo": "lp-materiais-de-construcao.zip",
+  "arquivos": 40,
+  "zip": 1396188,
+  "sha256": "ab520d8f5e8da75c2ca8948de28f0b198841d90ae8eb28300a17691dbc95e9a8",
   "topo": [
    "README.md",
    "css/",
@@ -57,7 +75,7 @@
   "arquivo": "lp-joias.zip",
   "arquivos": 14,
   "zip": 31934,
-  "sha256": "80e500ed521b2a374f7c41f1370a70913b9a54a6a32fd6532f948786a5890b33",
+  "sha256": "44fa9a00d04fa01dd0478a66baa149fc6e2fcf47abfde31993be860337bc1c78",
   "topo": [
    "README.md",
    "css/",
@@ -74,7 +92,7 @@
   "arquivo": "lp-suplementos.zip",
   "arquivos": 42,
   "zip": 763259,
-  "sha256": "7f225bdcf7daf99bc63eba80161c8175cd812981414cebf182b515ac04dd009a",
+  "sha256": "252316b19a78cf9c16facd009176f129675b3f81f67eb7f762cee115121d1b4e",
   "topo": [
    "README.md",
    "css/",
@@ -93,7 +111,7 @@
   "arquivo": "lp-acai.zip",
   "arquivos": 13,
   "zip": 29945,
-  "sha256": "890d1cb3fc54a95f470718caaaaad60dce7ce4040b6e7573767d62d5d66be856",
+  "sha256": "30a2854d7e6d18037a7498e280dabb44316725b081ce31bce969a25c101ef856",
   "topo": [
    "README.md",
    "css/",
@@ -110,7 +128,7 @@
   "arquivo": "lp-beleza.zip",
   "arquivos": 14,
   "zip": 30698,
-  "sha256": "f38c1015be6b7ed11e7ae819a3aa45a84a0425b623633de6d74b873f4b4ea93f",
+  "sha256": "d3ebf0933d23307f65f2d7fa75707064630b7d6937a184ce07b9fdddf05a44ca",
   "topo": [
    "README.md",
    "css/",
@@ -127,7 +145,7 @@
   "arquivo": "lp-farmacia.zip",
   "arquivos": 13,
   "zip": 28965,
-  "sha256": "8cfbec0cea182c918e41ca876f158a470afa4d14a3c35f0226e08dae35ad3276",
+  "sha256": "4bb8f3abe817ef67c033dc08160e50da9bcb951cef6284efa312ea6483ba1876",
   "topo": [
    "README.md",
    "css/",
@@ -144,7 +162,7 @@
   "arquivo": "lp-pet-shop.zip",
   "arquivos": 13,
   "zip": 29435,
-  "sha256": "22df76d3ba671b64a20519029d4bb133f73ea426c5297196548b5b8d45253a2e",
+  "sha256": "be947b0e5d95136f3b8e86241438f63ebb34bebdc2bb873c456608c20eae5d1c",
   "topo": [
    "README.md",
    "css/",
