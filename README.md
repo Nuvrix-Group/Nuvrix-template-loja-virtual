@@ -71,7 +71,12 @@ O banco tem sete tabelas. As regras que não podem falhar ficam nele também: um
 
 O que protege cada parte, com o arquivo onde está, fica em [SEGURANCA.md](SEGURANCA.md).
 
-<!-- velocidade -->
+## Velocidade
+
+<img src="docs/velocidade.webp" width="100%" alt="Velocidade no celular com 4G lenta: início em 1,7 segundo, página de um site em 2,2 segundos e entrar em 1,1 segundo">
+
+Medido em 28 de dezembro de 2026. O início pesa mais porque já busca as fotos dos primeiros sites da vitrine, que são longas para rolar dentro do cartão.
+
 ## O visual
 
 <img src="docs/visual.webp" width="100%" alt="Ficha do visual: símbolo N com a inclinação de 34,6 graus, as cinco cores e as letras Tomorrow e Figtree">
