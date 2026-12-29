@@ -89,7 +89,7 @@ Mudou um texto, rode `npm run montar`. Mudou uma LP, faça o commit nela e rode 
 1. Ponha a pasta dele no repositório das LPs e faça o commit. O nome é `lp-` mais o `id` que ele vai ter na loja, como `lp-joias`.
 2. Copie um item do `conteudo/sites.json` e troque os dados. `tres` diz se ele tem 3D, `fotos` é `unsplash` ou `nossas`, e `busca` guarda outras palavras que levam até ele.
 3. Ponha as cinco fotos dele em `publico/img/sites`. Os nomes seguem os das outras, como `joias-tela.webp` e `joias-fone.webp`.
-4. Em `scripts/montar.mjs`, acrescente a largura do cartão no fim da lista `LARG`. Pode ser `l4`, `l5` ou `l7`, e cada linha da vitrine soma 12.
+4. Acerte a lista `LARG` em `scripts/montar.mjs`. Ela tem a largura de cada cartão da vitrine, `l4`, `l5` ou `l7`, e cada linha precisa somar 12 para não sobrar buraco. Com onze sites, troque os três últimos `l4` por `l7`, `l5`, `l5` e `l7`.
 5. Crie um arquivo em `netlify/database/migrations` como o `20261228230000_materiais.sql`.
 6. Rode `npm run empacotar`.
 
