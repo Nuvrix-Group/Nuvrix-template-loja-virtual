@@ -95,7 +95,7 @@ Mudou um texto, rode `npm run montar`. Mudou uma LP, faça o commit nela e rode 
 
 ## O que já foi testado
 
-São 46 testes, e `npm run teste` roda todos. A frase embaixo de cada assunto é o nome de um deles.
+São 46 testes, e `npm run teste` roda todos. À direita estão alguns dos casos.
 
 <p>
   <picture>
@@ -104,7 +104,7 @@ São 46 testes, e `npm run teste` roda todos. A frase embaixo de cada assunto é
   </picture>
 </p>
 
-Neles a Stripe e as contas são imitadas. O [SEGURANCA.md](SEGURANCA.md) diz como cada parte é protegida e em qual arquivo.
+Nos testes, a Stripe e as contas são imitadas. O [SEGURANCA.md](SEGURANCA.md) diz como cada parte é protegida e em qual arquivo.
 
 A velocidade foi medida no site publicado, em 28 de dezembro de 2026, com um celular simulado em 4G lenta. Foram sete medidas de cada página, e vale a do meio. No início, a mais lenta passou de 2,4 segundos.
 
