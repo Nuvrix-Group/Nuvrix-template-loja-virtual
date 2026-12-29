@@ -1,0 +1,160 @@
+{
+ "calcados": {
+  "arquivo": "lp-calcados.zip",
+  "arquivos": 39,
+  "zip": 2479592,
+  "sha256": "5127b8c8a7d7c62e3585d4f160fdd4bac4e48883ed1f17192f81c20ca92e619b",
+  "topo": [
+   "README.md",
+   "css/",
+   "favicon.svg",
+   "gerencia.html",
+   "img/",
+   "index.html",
+   "js/",
+   "modelo/",
+   "LICENSE",
+   "COMO-COLOCAR-NO-AR.txt"
+  ]
+ },
+ "salao-de-beleza": {
+  "arquivo": "lp-salao-de-beleza.zip",
+  "arquivos": 35,
+  "zip": 1366761,
+  "sha256": "63ed1498dca6acffc47971f9f4b448f60f3b87c8b778ae31c4c3c49224ed68ce",
+  "topo": [
+   "README.md",
+   "css/",
+   "favicon.svg",
+   "gerencia.html",
+   "img/",
+   "index.html",
+   "js/",
+   "modelo/",
+   "LICENSE",
+   "COMO-COLOCAR-NO-AR.txt"
+  ]
+ },
+ "celulares": {
+  "arquivo": "lp-celulares.zip",
+  "arquivos": 43,
+  "zip": 916194,
+  "sha256": "d678bb5044dccbd0b8032b8ca8bc7be695cafef42d2f4cda2e256601b333af66",
+  "topo": [
+   "README.md",
+   "css/",
+   "favicon.svg",
+   "gerencia.html",
+   "img/",
+   "index.html",
+   "js/",
+   "modelo/",
+   "LICENSE",
+   "COMO-COLOCAR-NO-AR.txt"
+  ]
+ },
+ "joias": {
+  "arquivo": "lp-joias.zip",
+  "arquivos": 14,
+  "zip": 31934,
+  "sha256": "9cbc2d9a6aba86c47ec91a4fbb0ecd6470a8bdee26dfd5e7d052625eb634bb28",
+  "topo": [
+   "README.md",
+   "css/",
+   "favicon.svg",
+   "fotos.json",
+   "gerencia.html",
+   "index.html",
+   "js/",
+   "LICENSE",
+   "COMO-COLOCAR-NO-AR.txt"
+  ]
+ },
+ "suplementos": {
+  "arquivo": "lp-suplementos.zip",
+  "arquivos": 42,
+  "zip": 763259,
+  "sha256": "0b2d0a66a07f0f6d4acb3445e6bb3d6ec76f6bdde488b7711a8fd923a1a8450a",
+  "topo": [
+   "README.md",
+   "css/",
+   "favicon.svg",
+   "fonts/",
+   "fotos.json",
+   "gerencia.html",
+   "img/",
+   "index.html",
+   "js/",
+   "LICENSE",
+   "COMO-COLOCAR-NO-AR.txt"
+  ]
+ },
+ "acai": {
+  "arquivo": "lp-acai.zip",
+  "arquivos": 13,
+  "zip": 29945,
+  "sha256": "296c0a2b487169810c3909f6d009de5d7489d2cc002422ddc549f261f0b804d8",
+  "topo": [
+   "README.md",
+   "css/",
+   "favicon.svg",
+   "fotos.json",
+   "gerencia.html",
+   "index.html",
+   "js/",
+   "LICENSE",
+   "COMO-COLOCAR-NO-AR.txt"
+  ]
+ },
+ "beleza": {
+  "arquivo": "lp-beleza.zip",
+  "arquivos": 14,
+  "zip": 30698,
+  "sha256": "938643ce17b1e592d1c2400346ad1a2bf8bf3c165ee75cdd045a552916d94624",
+  "topo": [
+   "README.md",
+   "css/",
+   "favicon.svg",
+   "fotos.json",
+   "gerencia.html",
+   "index.html",
+   "js/",
+   "LICENSE",
+   "COMO-COLOCAR-NO-AR.txt"
+  ]
+ },
+ "farmacia": {
+  "arquivo": "lp-farmacia.zip",
+  "arquivos": 13,
+  "zip": 28965,
+  "sha256": "8ec37b1749fbf4e4fc4d3fc9cdcbc3ae9a241f2859488f3d63fcf7f955dec283",
+  "topo": [
+   "README.md",
+   "css/",
+   "favicon.svg",
+   "fotos.json",
+   "gerencia.html",
+   "index.html",
+   "js/",
+   "LICENSE",
+   "COMO-COLOCAR-NO-AR.txt"
+  ]
+ },
+ "pet-shop": {
+  "arquivo": "lp-pet-shop.zip",
+  "arquivos": 13,
+  "zip": 29435,
+  "sha256": "bea4649ae885aa59d54a681c864648abdd3d64d90bf39a2180e2b9e0c47a4774",
+  "topo": [
+   "README.md",
+   "css/",
+   "favicon.svg",
+   "fotos.json",
+   "gerencia.html",
+   "index.html",
+   "js/",
+   "LICENSE",
+   "COMO-COLOCAR-NO-AR.txt"
+  ]
+ }
+}

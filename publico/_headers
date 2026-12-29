@@ -1,0 +1,19 @@
+/*
+  Strict-Transport-Security: max-age=63072000; includeSubDomains
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self'; frame-src https://nuvrix-group.github.io; form-action 'self'; base-uri 'none'; frame-ancestors 'none'; require-trusted-types-for 'script'; trusted-types 'none'; upgrade-insecure-requests
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()
+  Cross-Origin-Opener-Policy: same-origin
+/entrar/*
+  Cache-Control: no-store
+  Referrer-Policy: no-referrer
+/minhas-compras/*
+  Cache-Control: no-store
+  Referrer-Policy: no-referrer
+/obrigado/*
+  Cache-Control: no-store
+  Referrer-Policy: no-referrer
+/img/sites/*
+  Cache-Control: public, max-age=604800

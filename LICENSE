@@ -1,0 +1,90 @@
+LICENÇA DE USO RESERVADO
+Template de loja virtual da Nuvrix
+
+Copyright (c) 2026 Nuvrix Group (https://github.com/Nuvrix-Group)
+Todos os direitos reservados.
+
+Este site é um template da Nuvrix Group, feito para uso das pessoas que fazem
+parte dela. Não é software livre nem de código aberto. Ele estar visível na
+internet ou no GitHub não autoriza ninguém a copiar.
+
+1. O que esta licença protege
+   - O código: HTML, CSS, JavaScript, servidor, banco de dados, testes e
+     scripts.
+   - O visual: as telas, a composição, a combinação de cores, o uso das letras,
+     os cantos cortados, a letra gigante em contorno, as faixas inclinadas, os
+     desenhos e as animações.
+   - O conteúdo: textos, imagens, diagramas, gráficos e documentação.
+   - A marca: o nome Nuvrix e o símbolo N.
+
+2. Quem pode usar
+   - A Nuvrix Group, sem limite.
+   - As pessoas que fazem parte da Nuvrix Group, nos trabalhos da Nuvrix Group
+     e enquanto fizerem parte dela. Elas podem copiar, mudar e publicar o
+     template nesses trabalhos. Isso não dá a ninguém, sozinho, o direito de
+     vender, ceder ou licenciar o template.
+
+3. O que é proibido para quem não faz parte da Nuvrix Group
+   - Copiar o site ou o código, inteiro ou em parte.
+   - Modificar o site ou criar outro a partir dele.
+   - Copiar o estilo: refazer as telas, a composição, as cores, as letras, os
+     desenhos ou as animações para chegar a um site igual ou parecido a ponto
+     de ser confundido com este, mesmo escrevendo o código do zero.
+   - Copiar por outro caminho: baixar as páginas, gravar com programa de
+     espelhamento, extrair o código pelo navegador, refazer a partir de captura
+     de tela, traduzir para outra linguagem ou pedir a uma inteligência
+     artificial que copie ou imite o site.
+   - Usar o código, as telas ou os textos para treinar modelos de inteligência
+     artificial.
+   - Instalar, hospedar, publicar, distribuir, vender, alugar ou ceder.
+   - Usar a marca Nuvrix, apresentar o trabalho como de outra autoria ou tirar
+     os avisos de direitos.
+
+   A proibição vale com ou sem lucro e para pessoa ou empresa.
+
+4. Autorização
+   Só vale por escrito e dada pela Nuvrix Group, para o uso que estiver escrito
+   nela. Contrato assinado com a Nuvrix Group vale como autorização, nos limites
+   dele. Pedidos: nuvrixgroup.contato@gmail.com
+
+5. GitHub
+   Se este repositório estiver público, os termos do GitHub deixam qualquer
+   usuário ver o código e fazer fork dele dentro do GitHub. Esta licença não dá
+   nenhum direito além desse: o fork não pode ser modificado, publicado nem
+   usado fora dali.
+
+6. Sites vendidos na loja
+   Os sites que aparecem à venda têm licença própria, que vai dentro do arquivo
+   de cada compra. Comprar um deles não dá direito sobre este template.
+
+7. Partes de outros autores
+   Seguem as licenças próprias, e nada aqui as restringe:
+   - letras Figtree e Tomorrow, do Google Fonts: SIL Open Font License 1.1
+     (scripts/letras);
+   - pacotes stripe, @netlify/database e @netlify/blobs: MIT;
+   - nomes e logos da Stripe, da Netlify, do Google e do WhatsApp: marcas dos
+     donos;
+   - fotos que aparecem nas telas dos sites: a licença está em cada site.
+
+8. Quem descumprir
+   Perde na hora qualquer autorização que tenha, precisa tirar a cópia do ar e
+   apagar o que copiou, e responde pelos prejuízos como a lei manda.
+
+9. Garantia
+   O template é entregue como está, sem garantia de funcionamento.
+
+10. Lei
+    Valem no Brasil a Lei 9.609/1998 (programas de computador), a Lei
+    9.610/1998 (direitos autorais) e a Lei 9.279/1996 (marcas e concorrência
+    desleal). Nada aqui tira os usos que essas leis permitem a qualquer pessoa.
+
+------------------------------------------------------------------------------
+
+English summary: all rights reserved by Nuvrix Group. This is not open source.
+This website is an internal template: only Nuvrix Group and its members, for
+Nuvrix Group work, may use it. No one else may copy, modify, host, distribute or
+sell it, in whole or in part, or reproduce its look (layout, color scheme,
+typography, artwork, animations) by any means, including rewriting it from
+scratch, mirroring tools or AI, without prior written permission from Nuvrix
+Group. Third-party parts (Figtree and Tomorrow fonts, npm packages, photos,
+trademarks) keep their own terms. The Portuguese text prevails.

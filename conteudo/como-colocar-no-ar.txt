@@ -1,0 +1,31 @@
+COMO COLOCAR O SITE NO AR
+{{NOME}}
+
+O site é feito de HTML, CSS e JavaScript. Não precisa instalar nada.
+
+1. Troque o nome
+   Abra o index.html em um editor de texto e troque "{{NOME}}" pelo nome da
+   sua loja. Faça o mesmo no gerencia.html e no js/gerencia-dados.js.
+
+2. Ponha o seu WhatsApp
+   Procure por https://wa.me/ no index.html e na pasta js. Troque por
+   https://wa.me/55 com o DDD e o número, sem espaço nem traço.
+
+3. Troque as fotos e os preços
+   As fotos e os preços estão no index.html. {{FOTOS}}
+   Use as fotos da sua loja.
+
+4. Aponte o mapa
+   Procure por google.com/maps e ponha o link da sua loja.
+
+5. Publique
+   Envie a pasta inteira para a sua hospedagem. Serve qualquer uma que aceite
+   site estático, como GitHub Pages, Netlify, Vercel ou Hostinger.
+
+ANTES DE USAR A ÁREA DA LOJA
+   O gerencia.html mostra como fica a parte de quem trabalha na loja. O que se
+   muda ali fica salvo só no aparelho de quem mudou, e ainda não tem senha de
+   verdade. Para valer para todo mundo, precisa de um banco de dados com
+   login, que é um serviço à parte.
+
+Dúvida: nuvrixgroup.contato@gmail.com

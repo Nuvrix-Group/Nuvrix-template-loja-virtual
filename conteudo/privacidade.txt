@@ -1,0 +1,33 @@
+Aqui está o que a loja guarda sobre você, para quê e por quanto tempo. Quem cuida dos dados é a Nuvrix Group.
+
+## O que guardamos
+
+- O seu e-mail, para você entrar na conta e receber o link de confirmação.
+- A sua senha, embaralhada. Ninguém da Nuvrix consegue ler.
+- Os seus pedidos: qual site, valor, data e situação.
+- A data de cada download, para proteger a sua conta.
+
+## O que não guardamos
+
+O número do cartão não passa por nós. Ele é digitado na página da Stripe, que cuida do pagamento e segue o aviso de privacidade dela.
+
+## Quem mais recebe dados
+
+- Netlify, onde ficam o site, as contas e o banco de dados.
+- Stripe, que recebe o seu e-mail e os dados do pagamento.
+- Google, que recebe o endereço de internet do seu aparelho quando carrega as letras da página.
+- GitHub, do mesmo jeito, quando você abre a demonstração de um site.
+
+Netlify, Stripe, Google e GitHub podem guardar dados fora do Brasil.
+
+## Cookies
+
+Só usamos os cookies que mantêm você dentro da conta. Não há cookie de propaganda nem de medição.
+
+## Por quanto tempo
+
+O e-mail e a senha ficam enquanto a conta existir. Os pedidos ficam pelo prazo que a lei pede para compras.
+
+## Seus direitos
+
+Você pode pedir para ver, corrigir ou apagar os seus dados. Escreva para nuvrixgroup.contato@gmail.com do mesmo e-mail da conta.

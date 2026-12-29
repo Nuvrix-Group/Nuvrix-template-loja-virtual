@@ -1,0 +1,37 @@
+# © 2026 Nuvrix Group. Uso reservado: veja a LICENSE.
+# Refaz os gráficos do README (membros, commits e linguagens) a cada envio e uma vez por dia.
+# Os desenhos ficam no ramo "graficos", para não criar commit no meio do trabalho de ninguém.
+name: Gráficos do README
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 9 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: graficos
+  cancel-in-progress: true
+jobs:
+  desenhar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
+        with:
+          ref: graficos
+          path: .saida
+      - run: node scripts/placar.mjs .saida
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Guardar se mudou
+        working-directory: .saida
+        run: |
+          git add membros.svg linguagens.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Gráficos do README"
+          git push

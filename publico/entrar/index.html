@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<!-- © 2026 Nuvrix Group. Uso reservado: veja a LICENSE. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Entrar na conta | Loja da Nuvrix</title>
+<meta name="description" content="Entre ou crie a conta para comprar e baixar os sites.">
+<meta name="theme-color" content="#111115">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:title" content="Entrar na conta | Loja da Nuvrix"><meta property="og:description" content="Entre ou crie a conta para comprar e baixar os sites."><meta property="og:image" content="/img/compartilhar.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Tomorrow:wght@600;700&amp;display=swap">
+<link rel="stylesheet" href="/css/loja.css"><link rel="stylesheet" href="/css/sites.css">
+<script type="module" src="/js/loja.js"></script><script type="module" src="/js/entrar.js"></script>
+</head>
+<body class="acesso">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo"><a class="marca" href="/" aria-label="Loja da Nuvrix, início"><svg class="simbolo" aria-hidden="true"><use href="/img/marca.svg#simbolo"/></svg><svg class="nome" aria-hidden="true"><use href="/img/marca.svg#nome"/></svg></a>
+<nav aria-label="Principal"><a href="/#sites">Sites</a><a href="/#como">Como funciona</a></nav><a class="conta" href="/entrar/" data-conta aria-current="page"><span>Entrar</span></a></header>
+<main id="conteudo" tabindex="-1">
+<div class="porta"><div class="lado" aria-hidden="true"><p class="gigante"><span>Conta</span></p><span class="tela" data-levando hidden><img alt="" width="1440" height="900"></span><svg class="simbolo"><use href="/img/marca.svg#simbolo"/></svg></div>
+<div class="papel"><p class="levando" data-texto-levando hidden></p>
+<section data-parte="entrar"><h1>Entrar</h1><form data-form="entrar" action="/api/conta/entrar" method="post" novalidate><div class="campo"><label for="e1">E-mail</label><input id="e1" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254"><p class="erro" data-erro="email" hidden></p></div><div class="campo"><label for="s1">Senha</label><span class="com-olho"><input id="s1" name="senha" type="password" autocomplete="current-password" required maxlength="72"><button type="button" data-olho aria-pressed="false">Mostrar</button></span><p class="erro" data-erro="senha" hidden></p></div><p class="recado" role="alert" data-recado></p><button class="botao cheio">Entrar</button></form><p class="troca"><a href="#criar">Criar conta</a><a href="#recuperar">Esqueci a senha</a></p></section>
+<section data-parte="criar" hidden><h1>Criar conta</h1><form data-form="criar" action="/api/conta/criar" method="post" novalidate><div class="campo"><label for="e2">E-mail</label><input id="e2" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254"><p class="erro" data-erro="email" hidden></p></div><div class="campo"><label for="s2">Senha</label><span class="com-olho"><input id="s2" name="senha" type="password" autocomplete="new-password" required minlength="12" maxlength="72" aria-describedby="s2-d"><button type="button" data-olho aria-pressed="false">Mostrar</button></span><small id="s2-d">Pelo menos 12 letras ou números. Uma frase curta serve.</small><p class="erro" data-erro="senha" hidden></p></div><label class="pote" aria-hidden="true">Não preencha<input name="site" tabindex="-1" autocomplete="off"></label><p class="recado" role="alert" data-recado></p><button class="botao cheio">Criar conta</button><small>Ao criar a conta, você concorda com o <a href="/privacidade/">aviso de privacidade</a>.</small></form><p class="troca"><a href="#entrar">Já tenho conta</a></p></section>
+<section data-parte="recuperar" hidden><h1>Esqueci a senha</h1><form data-form="recuperar" action="/api/conta/recuperar" method="post" novalidate><div class="campo"><label for="e3">E-mail</label><input id="e3" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254"><p class="erro" data-erro="email" hidden></p></div><p class="recado" role="alert" data-recado></p><button class="botao cheio">Mandar o link</button></form><p class="troca"><a href="#entrar">Voltar</a></p></section>
+<section data-parte="nova" hidden><h1>Nova senha</h1><form data-form="nova" action="/api/conta/nova-senha" method="post" novalidate><div class="campo"><label for="s4">Nova senha</label><span class="com-olho"><input id="s4" name="senha" type="password" autocomplete="new-password" required minlength="12" maxlength="72" aria-describedby="s4-d"><button type="button" data-olho aria-pressed="false">Mostrar</button></span><small id="s4-d">Pelo menos 12 letras ou números. Uma frase curta serve.</small><p class="erro" data-erro="senha" hidden></p></div><p class="recado" role="alert" data-recado></p><button class="botao cheio">Salvar a senha</button></form></section>
+<section data-parte="email" hidden><h1>Confira o e-mail</h1><p data-texto-email></p><p class="troca"><a href="#entrar">Já confirmei, entrar</a></p></section>
+<section data-parte="espera" hidden><h1>Um instante</h1><p>Estamos conferindo o link do e-mail.</p></section>
+<noscript><p>Para entrar, o navegador precisa estar com o JavaScript ligado.</p></noscript></div></div>
+</main>
+<footer class="rodape"><div class="dentro"><a class="marca" href="/" aria-label="Loja da Nuvrix, início"><svg class="simbolo" aria-hidden="true"><use href="/img/marca.svg#simbolo"/></svg><svg class="nome" aria-hidden="true"><use href="/img/marca.svg#nome"/></svg></a>
+<ul><li><a href="mailto:nuvrixgroup.contato@gmail.com">nuvrixgroup.contato@gmail.com</a></li><li><a href="https://nuvrix-group.github.io/">Conheça a Nuvrix Group</a></li></ul><ul><li><a href="/licenca/">Licença de uso</a></li><li><a href="/privacidade/">Privacidade</a></li></ul><p>© 2026 Nuvrix Group. <a href="https://github.com/Nuvrix-Group/Nuvrix-template-loja-virtual/blob/main/LICENSE">Proibido copiar o site, o código ou o visual.</a></p></div></footer>
+</body>
+</html>

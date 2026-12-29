@@ -1,0 +1,11 @@
+# © 2026 Nuvrix Group. Uso reservado: veja a LICENSE.
+[build]
+  command = "node scripts/montar.mjs && node scripts/cofre.mjs"
+  publish = "publico"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"

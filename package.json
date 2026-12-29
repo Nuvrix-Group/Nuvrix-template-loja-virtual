@@ -1,0 +1,24 @@
+{
+  "name": "nuvrix-template-loja-virtual",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "montar": "node scripts/montar.mjs",
+    "empacotar": "node scripts/empacotar.mjs && node scripts/montar.mjs",
+    "teste": "node --test --test-force-exit \"testes/*.test.mjs\"",
+    "abrir": "node testes/servir.mjs",
+    "vitrine": "node scripts/vitrine.mjs",
+    "graficos": "node scripts/placar.mjs .saida"
+  },
+  "dependencies": {
+    "@netlify/blobs": "11.1.15",
+    "@netlify/database": "2.0.6",
+    "stripe": "23.4.0"
+  },
+  "devDependencies": {
+    "@netlify/database-dev": "1.0.2"
+  }
+}

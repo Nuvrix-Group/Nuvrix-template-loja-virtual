@@ -1,0 +1,8 @@
+node_modules/
+.netlify/
+.saida/
+.env
+.env.*
+!.env.example
+# os ZIPs que a loja vende: node scripts/empacotar.mjs refaz
+cofre/*.zip
