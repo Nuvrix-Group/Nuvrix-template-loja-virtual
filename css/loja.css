@@ -84,7 +84,8 @@ em { font-style: normal; color: var(--lima); }
 .palco .gigante { position: static; order: 1; margin: 8px 0 -40px; }
 .cena, .agora, .fila { order: 2; }
 .agora { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; }
-.agora h2 { font-size: 1.6rem; }
+.agora h2 { font-size: min(1.6rem, 6.5vw); }
+@media (max-width: 599px) { .agora h2 { flex-basis: 100%; } } /* o preço fica sempre embaixo: a página não pula quando o site muda */
 .agora .botao { margin-left: auto; --c: 12px; min-height: 48px; padding-inline: 22px; }
 .faixa { position: absolute; inset: 0; background-size: cover; background-position: top; will-change: transform; }
 .fila { display: flex; gap: 12px; align-items: center; min-width: 0; }
@@ -274,7 +275,7 @@ form { display: grid; gap: 20px; }
   .cena .tela { width: 90%; }
   .cena .fone { width: 21.5%; bottom: -6px; }
   .agora { grid-area: 2 / 2; margin-top: 34px; gap: 8px 26px; }
-  .agora h2 { font-size: 1.9rem; }
+  .agora h2 { font-size: clamp(1.3rem, 2.1vw, 1.9rem); }
   .fila { grid-area: 3 / 1 / 4 / 3; margin-top: 26px; }
   .fila ul { flex: 1; overflow: visible; margin: 0; padding: 0; }
   .fila li { flex: 1; }
